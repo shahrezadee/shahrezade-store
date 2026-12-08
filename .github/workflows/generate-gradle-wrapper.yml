@@ -21,35 +21,27 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Gradle 9.9.3
+      - name: Set up Gradle 8.9
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.9.3'
+          gradle-version: '8.9'
 
-      - name: Generate wrapper files
-        shell: bash
+      - name: Validate Android project exists
         run: |
-          set -euo pipefail
-          mkdir -p /tmp/shahrezade-wrapper
-          cd /tmp/shahrezade-wrapper
-          gradle wrapper --gradle-version=9.9.3 --gradle-distribution-sha256-sum=4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b
-          ./gradlew wrapper
-          mkdir -p "$GITHUB_WORKSPACE/android-offline/03_ANDROID_APP_WRAPPER/gradle/wrapper"
-          cp gradlew gradlew.bat "$GITHUB_WORKSPACE/android-offline/03_ANDROID_APP_WRAPPER/"
-          cp gradle/wrapper/gradle-wrapper.jar gradle/wrapper/gradle-wrapper.properties "$GITHUB_WORKSPACE/android-offline/03_ANDROID_APP_WRAPPER/gradle/wrapper/"
-          chmod +x "$GITHUB_WORKSPACE/android-offline/03_ANDROID_APP_WRAPPER/gradlew"
+          test -f 03_ANDROID_APP_WRAPPER/settings.gradle
+          test -f 03_ANDROID_APP_WRAPPER/build.gradle
+          test -f 03_ANDROID_APP_WRAPPER/app/build.gradle
 
-      - name: Commit wrapper files when project exists
-        shell: bash
+      - name: Generate Gradle 8.9 wrapper
+        working-directory: 03_ANDROID_APP_WRAPPER
         run: |
-          set -euo pipefail
-          cd "$GITHUB_WORKSPACE"
-          if [ ! -d android-offline/03_ANDROID_APP_WRAPPER ]; then
-            echo "Android project directory is not present yet. Wrapper files generated but cannot be committed."
-            exit 1
-          fi
+          gradle wrapper --gradle-version=8.9
+          chmod +x gradlew
+
+      - name: Commit wrapper files
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add android-offline/03_ANDROID_APP_WRAPPER/gradlew android-offline/03_ANDROID_APP_WRAPPER/gradlew.bat android-offline/03_ANDROID_APP_WRAPPER/gradle/wrapper/
-          git commit -m "Add Gradle 9.9.3 wrapper for Android project" || echo "No wrapper changes to commit"
+          git add 03_ANDROID_APP_WRAPPER/gradlew 03_ANDROID_APP_WRAPPER/gradlew.bat 03_ANDROID_APP_WRAPPER/gradle/wrapper/
+          git commit -m "Add compatible Gradle 8.9 wrapper" || echo "No wrapper changes to commit"
           git push origin HEAD:android-offline-v3.1-build
