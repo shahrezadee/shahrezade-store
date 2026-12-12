@@ -3,7 +3,7 @@
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Repository:** shahrezadee/shahrezade-store  
 **Branch:** docs/functional-catalog-a2-v0.1  
-**Status:** Proposed conceptual model for review. No database schema or migration is authorized by this document.
+**Status:** FOUNDER APPROVED AS CONCEPTUAL DEVELOPMENT BASELINE ONLY (see A8 Founder Approval Addendum). No production database schema or live migration is authorized by this document.
 
 ## 1. Purpose and boundaries
 
@@ -296,7 +296,7 @@ Physical index choices and isolation implementation are deferred to A6.
 | Physical schema/DB choice | NOT RUN | A6 |
 | Threat model | NOT RUN | A7 |
 | Migration/test plan | NOT RUN | A6/A7 |
-| Founder approval | PENDING | Proposed conceptual model only |
+| Founder approval | APPROVED — CONCEPTUAL DEVELOPMENT BASELINE | Physical schema and production migration remain separately gated |
 
 **Gate:** CONDITIONAL / REVIEW. A5 is a conceptual proposal; it is not a physical schema, migration, approved technology decision or production authorization.
 
@@ -311,4 +311,4 @@ Physical index choices and isolation implementation are deferred to A6.
 - Version 0.1 — first conceptual data model and event catalogue.
 - No existing approved corporate decision changed.
 - No database, application code, live data, credentials or deployment modified.
-- Founder approval: pending.
+- Founder approval: APPROVED for digital-system design, development, GitHub and documentation only; production schema/migrations remain gated.
