@@ -3,7 +3,7 @@
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Repository:** shahrezadee/shahrezade-store  
 **Branch:** docs/functional-catalog-a2-v0.1  
-**Status:** Review findings and test plan. No remediation code, deployment, live data or credential operation performed.
+**Status:** FOUNDER APPROVED AS SECURITY / PRIVACY / QA DEVELOPMENT BASELINE (see A8 Founder Approval Addendum). This does not represent completed remediation, security certification or production approval.
 
 ## 1. Purpose and evidence limits
 
@@ -213,7 +213,7 @@ A release candidate is not eligible for production until:
 | Penetration test | NOT RUN | No live environment or authorization |
 | Legal/privacy counsel review | NOT RUN | Local specialist review required |
 | Backup/restore exercise | NOT RUN | No environment accessed |
-| Founder approval | PENDING | A8 review required |
+| Founder approval | APPROVED — PLAN / DEVELOPMENT SCOPE ONLY | Runtime tests, counsel review and release gates remain open |
 
 **Gate:** NOT ASSESSED FOR RELEASE / REVIEW REQUIRED. A7 is a plan and static risk review, not security certification or production approval.
 
@@ -221,4 +221,4 @@ A release candidate is not eligible for production until:
 
 - Version 0.1 — threat model, static observations, privacy baseline and QA plan.
 - No application code, database, production system, live data or credentials changed.
-- Founder approval: pending.
+- Founder approval: APPROVED for security/privacy/QA design and development only; security certification and production release remain gated.
