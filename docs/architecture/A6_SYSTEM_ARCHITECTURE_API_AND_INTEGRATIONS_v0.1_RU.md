@@ -3,7 +3,7 @@
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Repository:** shahrezadee/shahrezade-store  
 **Branch:** docs/functional-catalog-a2-v0.1  
-**Status:** Architecture proposal for review. No application source, database, cloud resource, credential or deployment changed.
+**Status:** FOUNDER APPROVED AS DEVELOPMENT ARCHITECTURE BASELINE (see A8 Founder Approval Addendum). No production application, database, cloud resource, credential or deployment change is authorized by this status.
 
 ## 1. Purpose and evidence boundary
 
@@ -335,7 +335,7 @@ Candidate values are not final selections. ADR approval is required before imple
 | Full code-level source audit | PARTIAL | Target repo app inspected; prior ZIP inspected selectively, no execution |
 | Build/typecheck/migration/runtime tests | NOT RUN | No dependency install or execution authorized/performed |
 | Provider/legal validation | NOT RUN | Provider and legal choices remain open |
-| Founder approval | PENDING | Architecture is proposed only |
+| Founder approval | APPROVED — DEVELOPMENT SCOPE ONLY | Production topology, migrations and live provider activation remain gated |
 
 **Gate:** CONDITIONAL / REVIEW. This document is not a final technology selection, API implementation, production topology, deployment plan approval or permission to run migrations.
 
@@ -350,4 +350,4 @@ Candidate values are not final selections. ADR approval is required before imple
 - Version 0.1 — first system architecture and API contract proposal.
 - Existing approved corporate decisions not changed.
 - No application source, database, live data, cloud resource, credential or deployment modified.
-- Founder approval: pending.
+- Founder approval: APPROVED for digital-system design, development, GitHub and documentation only; production deployment/live integrations remain gated.
