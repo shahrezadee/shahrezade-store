@@ -3,7 +3,7 @@
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Repository:** shahrezadee/shahrezade-store  
 **Branch:** docs/functional-catalog-a2-v0.1  
-**Status:** Prepared for Founder Review. No Founder decision is assumed, recorded or granted by the engineering team.
+**Status:** FOUNDER APPROVED — DEVELOPMENT / DOCUMENTATION SCOPE ONLY. Founder Approval Addendum dated 2026-12-12 governs any conflicting PENDING wording in the original draft.
 
 ## 1. Purpose
 
@@ -160,3 +160,75 @@ Silence, continued discussion or a repository commit is not approval.
 - No approved corporate decisions changed.
 - No live system, application source, database, production data, credential or deployment modified.
 - Founder decisions: pending.
+
+
+---
+
+# FOUNDER APPROVAL ADDENDUM — FINAL
+
+**Decision date:** 2026-12-12  
+**Approver:** Founder / project owner (explicit instruction in the project conversation)  
+**Decision:** APPROVED — ALL FDR-01–FDR-18, strictly within the scope defined below.  
+**Effective scope:** Correct, complete and unrestricted further design, documentation, repository work and engineering development of the Shahrezade Digital System, including GitHub artifacts and supporting technical documentation.
+
+## A. Founder decision
+
+The Founder has explicitly approved all 18 decisions in the A8 register for the purpose of developing the digital system and maintaining its GitHub repository and engineering documentation. This approval removes the need to return to the Founder merely to continue the authorized design and development work within this scope.
+
+The approval covers:
+- acceptance of A2–A7 as the current working architecture and functional baseline, subject to controlled revision where implementation evidence requires it;
+- use of the proposed role, workflow, conceptual data, system architecture, API, integration, security, privacy and QA designs as engineering baselines;
+- technical investigation and documentation of the candidate stack and delivery channels;
+- design and implementation of non-production functionality, test environments, mock integrations and financial simulations;
+- source reconciliation, repository organization, code implementation and engineering documentation on the approved development branch;
+- preparation of technical decisions, ADRs, test plans, security remediation and implementation plans needed to complete the digital system.
+
+## B. Interpretation of all FDR decisions
+
+| Decision IDs | Founder status | Authorized interpretation |
+|---|---|---|
+| FDR-01–FDR-05 | APPROVED | A2–A5 accepted as development baselines within their stated conceptual/design scope. |
+| FDR-06–FDR-08 | APPROVED | Proceed with architecture and technology/channel investigation and engineering decisions; record evidence and ADRs. |
+| FDR-09–FDR-13 | APPROVED FOR DIGITAL DESIGN ONLY | Design payment, legal/tax, returns, RateCard, commission and financing-related system modules, interfaces, data structures and simulations. No real provider activation, legal conclusion, financial offer, rate publication, capital intake or payment operation is authorized. |
+| FDR-14 | APPROVED | Preserve Founder-reserved powers and document DoA/Reserved Matters. No delegation or transfer of Founder authority is implied. |
+| FDR-15–FDR-16 | APPROVED FOR DESIGN / TECHNICAL PLANNING | Develop pilot, delivery, data-region, continuity and cloud architecture proposals and assessments. No external commitment, production data transfer or paid provider commitment is implied. |
+| FDR-17 | APPROVED | Engineering implementation phase is authorized within this addendum's development-only boundaries. Begin with source reconciliation and proceed through controlled development, testing and documentation. |
+| FDR-18 | APPROVED AS A DESIGN REQUIREMENT ONLY | Design and prepare the production-release and live-payment capability, controls, checklists and readiness criteria. This is not authorization to deploy to production, expose a live service, connect live payment processing, accept real payments, migrate production data or commence live financial operations. Those actions require separate explicit authorization. |
+
+## C. Scope boundaries and continuing controls
+
+This approval is broad for digital-system development, but it is not a blanket authorization for real-world commercial or regulated activity.
+
+The following boundaries remain in force:
+1. No live payment processing, collection, payout or movement of real funds.
+2. No production deployment, public exposure or production database migration.
+3. No real customer, supplier, partner or employee sensitive data in an unapproved environment.
+4. No external commercial commitments, supplier/customer/partner communications, contracts or legal representations on behalf of Shahrezade.
+5. No activation or publication of actual commissions, RateCards, investment terms, batch returns or financial promises. Financial functionality may be implemented in simulation/test mode using clearly labelled non-operative sample data.
+6. No purchase of paid services, cloud commitments, provider subscriptions or other expenditure without a separate budget/authority approval where required.
+7. No disclosure, creation, transfer or modification of credentials or secrets except through approved secure engineering procedures and explicit access authorization.
+8. Do not overwrite or repurpose the existing Content Planner. Preserve it as a separate application/workstream.
+9. Do not alter previously approved corporate principles, Founder powers or ownership/governance decisions.
+10. Continue to apply NEXUS least-privilege, reversible-change, evidence-first, QA and Security gates. Tests and reviews must be reported only when actually performed.
+
+## D. Development execution authority
+
+The engineering team may proceed without further Founder confirmation for ordinary, reversible work within the approved development scope, including:
+- read-only repository and source-package inspection;
+- source reconciliation and gap analysis;
+- creating and updating documentation, architecture records, diagrams, tests and development-branch code;
+- implementing non-production modules and test fixtures;
+- running local/static/unit/integration tests in a controlled development environment when dependencies and environment are safe;
+- preparing pull requests for review, without merging to the default branch unless separately authorized.
+
+Any action crossing the boundaries in Section C remains gated and must not be inferred from this approval.
+
+## E. Supersession and status correction
+
+This Addendum is the controlling Founder decision record for A8 v0.1. It supersedes statements in the original draft that FDR-01–FDR-18 are wholly PENDING or that implementation cannot begin pending another general Founder approval. Those statements remain relevant only to activities outside the development-only scope defined here.
+
+The approval does not convert unperformed testing, legal review, security certification, production readiness or vendor due diligence into completed work. Their status must remain NOT RUN, REQUIRED, IN PROGRESS or PENDING as evidence dictates.
+
+**Final Founder status:** ALL FDR-01–FDR-18 APPROVED FOR DIGITAL-SYSTEM DESIGN, DEVELOPMENT, GITHUB AND DOCUMENTATION, SUBJECT TO THE EXPLICIT BOUNDARIES ABOVE.
+
+**Next authorized engineering action:** perform read-only reconciliation of the uploaded Digital Ecosystem Code Package v0.1 against the current GitHub repository and branch, preserve the Content Planner, then produce a verified gap matrix and controlled implementation sequence.
