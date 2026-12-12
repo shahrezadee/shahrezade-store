@@ -143,7 +143,13 @@ The repository branch search returned four branches:
 
 The following paths were checked on the first three branches: flexgrid-api/README.md, README.md and content-planner/index.html. The FlexGrid API README and root README were not found on those branches; the Content Planner file was found with the same blob SHA (547df5f443e63e2337d98674470983bb67c53a13) and 83,319-byte content on all three. This strengthens the conclusion that the sampled repository branches contain the Content Planner workstream, not the supplied FlexGrid code package at the expected path. It is still a path-based inspection, not a complete Git tree export.
 
-## 12. NEXUS execution record
+
+## 12. Founder approval synchronization
+Following the Founder Approval Addendum in A8, the status headers and Founder-approval rows in A2 and A4–A7 were synchronized to state that these documents are approved as digital-system design/development/documentation baselines only. Their technical versions remain DRAFT v0.1; approval does not mean implementation, testing, legal review, security certification or production readiness has been completed. Each updated file was fetched again from GitHub and verified to contain the approved development-scope status, with the old generic pending Founder status removed.
+
+A3 remains a repository gap: the expected A3 Role & Permission Matrix and Financial Calculator document was not found at its expected path. The legacy project Library contains related source references (including the Unified Terminology and Participant Role Matrix, Financial Control System and EHX Data Architecture), but the exact A3 artifact/version has not yet been identified. A3 must be reconciled against those canonical source documents before creating or importing a replacement.
+
+## 13. NEXUS execution record
 - Mode: read-only source reconciliation.
 - Archive inspection: completed for archive manifest, root README and implementation status.
 - GitHub inspection: direct path fetches performed for the listed paths.
