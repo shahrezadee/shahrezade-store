@@ -3,7 +3,8 @@
 **Status:** Static audit completed; full release qualification blocked by dependency registry access.  
 **Scope:** Only the supplied Shahrezade Digital Ecosystem source package and its isolated working copy. No other repositories, branches or documentation sets were inspected.  
 **Artifact:** Shahrezade_Digital_Ecosystem_Code_Package_v0.2.1_Technical_Audit.zip  
-**SHA-256:** a277615f611218e7ad288c0c4b48bd6d713e0afa349abbc69f852cb3f1f73a9a
+**Archive SHA-256:** 0d0fe0ec069da591ddacc3e2dc7f7d314a6e0fc1b8f2c1a87e47464d59ad6e68  
+**Archive contents:** 113 files; 112 file hashes listed in SHA256SUMS.txt (manifest excludes itself).
 
 ## 1. Verified results
 
