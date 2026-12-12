@@ -133,7 +133,17 @@ The package reports a TypeScript syntax transpilation check only. This is not eq
 - Run lint, typecheck, Prisma validation, build and tests; report actual results and failures.
 - Do not run migrations against live or shared databases.
 
-## 10. NEXUS execution record
+
+## 11. Additional branch coverage check
+The repository branch search returned four branches:
+- claude/shahrezade-content-planner-7ty4dp (repository default branch);
+- android-offline-v3.1-build;
+- claude/blissful-galileo-5lardu;
+- docs/functional-catalog-a2-v0.1.
+
+The following paths were checked on the first three branches: flexgrid-api/README.md, README.md and content-planner/index.html. The FlexGrid API README and root README were not found on those branches; the Content Planner file was found with the same blob SHA (547df5f443e63e2337d98674470983bb67c53a13) and 83,319-byte content on all three. This strengthens the conclusion that the sampled repository branches contain the Content Planner workstream, not the supplied FlexGrid code package at the expected path. It is still a path-based inspection, not a complete Git tree export.
+
+## 12. NEXUS execution record
 - Mode: read-only source reconciliation.
 - Archive inspection: completed for archive manifest, root README and implementation status.
 - GitHub inspection: direct path fetches performed for the listed paths.
