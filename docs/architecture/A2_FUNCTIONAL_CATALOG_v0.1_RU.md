@@ -2,7 +2,7 @@
 
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Target:** shahrezadee/shahrezade-store  
-**Status:** Founder Review pending. This is a functional design document, not evidence of implementation or approval to launch.
+**Status:** FOUNDER APPROVED FOR DIGITAL-SYSTEM DESIGN / DEVELOPMENT / GITHUB / DOCUMENTATION ONLY (see A8 Founder Approval Addendum). This remains a functional design document, not evidence of implementation or approval to launch.
 
 ## 1. Source hierarchy and change control
 
@@ -235,7 +235,7 @@ All remain GATED until approved and recorded in the Decision Register.
 | Code-to-catalogue traceability audit | NOT RUN | Separate read-only audit required |
 | Automated tests/build | NOT RUN | Documentation-only stage |
 | Full threat model | NOT RUN | A7 deliverable |
-| Founder approval | PENDING | Draft remains unapproved |
+| Founder approval | APPROVED — DEVELOPMENT SCOPE ONLY | A8 Founder Approval Addendum; launch remains separately gated |
 
 **Gate:** CONDITIONAL / REVIEW. A2 is a working catalogue for A3–A7, not an approved final specification or production authorization.
 
@@ -254,4 +254,4 @@ All remain GATED until approved and recorded in the Decision Register.
 - No existing approved corporate decision changed.
 - No existing application source file modified.
 - No production system, live data, credentials or deployment touched.
-- Founder approval: pending.
+- Founder approval: APPROVED for digital-system design, development, GitHub and documentation only; production/live financial activity remains gated.
