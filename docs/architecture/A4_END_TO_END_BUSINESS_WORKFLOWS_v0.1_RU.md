@@ -3,7 +3,7 @@
 **Version:** 0.1 DRAFT | **Date:** 2026-12-12  
 **Repository:** shahrezadee/shahrezade-store  
 **Branch:** docs/functional-catalog-a2-v0.1  
-**Status:** Engineering draft; Founder Review pending. Not an authorization for live financial, legal or operational activity.
+**Status:** FOUNDER APPROVED FOR DIGITAL-SYSTEM DESIGN / DEVELOPMENT / DOCUMENTATION ONLY (see A8 Founder Approval Addendum). Not an authorization for live financial, legal or operational activity.
 
 ## 1. Purpose and source hierarchy
 
@@ -380,7 +380,7 @@ No target or SLA from E2.0 is active merely because it appears in this draft.
 | API/data model conformance | NOT RUN | A5/A6 |
 | Threat model and privacy review | NOT RUN | A7 |
 | Automated tests | NOT RUN | No application code changed |
-| Founder approval | PENDING | Draft only |
+| Founder approval | APPROVED — DEVELOPMENT SCOPE ONLY | A8 Founder Approval Addendum; operational activation remains gated |
 
 **Gate:** CONDITIONAL / REVIEW. A4 is a workflow specification, not an implementation, approved operating procedure, legal opinion, active RateCard or production authorization.
 
@@ -396,4 +396,4 @@ No target or SLA from E2.0 is active merely because it appears in this draft.
 - Version 0.1 — first end-to-end workflow specification.
 - Existing approved corporate decisions not changed.
 - No application source code, live data, production service, credentials or deployment modified.
-- Founder approval: pending.
+- Founder approval: APPROVED for digital-system design, development, GitHub and documentation only; live financial/legal/operational activity remains gated.
